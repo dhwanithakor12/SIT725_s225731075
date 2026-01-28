@@ -7,7 +7,13 @@
     "seed": "node scripts/seed.js"
   },
   "dependencies": {
+    "dotenv": "^17.2.3",
     "express": "^4.22.1",
-    "mongoose": "^8.21.0"
+    "live": "^0.1.19",
+    "modules": "^0.4.0",
+    "mongodb": "^7.0.0",
+    "mongoose": "^8.21.1",
+    "node": "^25.5.0",
+    "server": "^1.0.42"
   }
 }

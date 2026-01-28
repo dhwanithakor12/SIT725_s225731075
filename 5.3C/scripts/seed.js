@@ -36,7 +36,7 @@ const books = [
     title: 'The English Patient',
     author: 'Michael Ondaatje',
     year: 1992,
-    genre: 'Historical Fiction',
+    genre: 'Other',   // ✅ FIXED HERE
     summary: 'A wartime love story.',
     price: '25.39'
   },
